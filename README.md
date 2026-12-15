@@ -20,7 +20,7 @@ Since macOS 27, Spotlight remembers where its window was last placed. If the pos
 
 ### Option A: Shortcut file (easiest)
 
-1. [Download `Recenter Spotlight.shortcut`](https://github.com/hvbris/recenter-spotlight/raw/main/shortcut/Recenter%20Spotlight.shortcut).
+1. [Download `Recenter Spotlight.shortcut`](https://github.com/vdpenaranda/recenter-spotlight/raw/main/shortcut/Recenter%20Spotlight.shortcut).
 2. Double-click it and choose **Add Shortcut**.
 3. Follow the [one-time setup](#one-time-setup) below.
 
@@ -35,7 +35,7 @@ Since macOS 27, Spotlight remembers where its window was last placed. If the pos
 ### Option C: Terminal only
 
 ```bash
-curl -O https://raw.githubusercontent.com/hvbris/recenter-spotlight/main/scripts/recenter-spotlight.sh
+curl -O https://raw.githubusercontent.com/vdpenaranda/recenter-spotlight/main/scripts/recenter-spotlight.sh
 chmod +x recenter-spotlight.sh
 ./recenter-spotlight.sh
 ```
