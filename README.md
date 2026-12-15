@@ -20,7 +20,7 @@ Since macOS 27, Spotlight remembers where its window was last placed. If the pos
 
 ### Option A: Shortcut file (easiest)
 
-1. Download [`Recenter Spotlight.shortcut`](shortcut/) from this repo.
+1. [Download `Recenter Spotlight.shortcut`](https://github.com/hvbris/recenter-spotlight/raw/main/shortcut/Recenter%20Spotlight.shortcut).
 2. Double-click it and choose **Add Shortcut**.
 3. Follow the [one-time setup](#one-time-setup) below.
 
