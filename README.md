@@ -4,6 +4,8 @@ A one-key fix for the macOS 27 Spotlight window that keeps opening in random pla
 
 Since macOS 27, Spotlight remembers where its window was last placed. If the position gets saved somewhere odd, Spotlight keeps showing up there. This shortcut clears the saved position, restarts Spotlight and tells you whether it worked, all from a keyboard shortcut.
 
+![Spotlight centered again after running the shortcut](assets/spotlight-centered.jpg)
+
 ## Features
 
 - Resets Spotlight to its default centered position
