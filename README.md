@@ -13,7 +13,7 @@ Since macOS 27, Spotlight remembers where its window was last placed. If the pos
 
 ## Requirements
 
-- macOS 27
+- macOS 27 (tested on macOS 27.3, build 26C62)
 - The Shortcuts app (built in)
 
 ## Install
